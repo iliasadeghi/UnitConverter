@@ -12,9 +12,11 @@ __pycache__/
 .coverage
 htmlcov/
 
-# PyInstaller output (build.bat regenerates the .spec file every time)
+# PyInstaller output (build.bat regenerates the .spec file every time).
+# The finished exe is kept in git so it can be downloaded without building.
 build/
-dist/
+dist/*
+!dist/UnitConverter.exe
 *.spec
 
 # Editors / OS
