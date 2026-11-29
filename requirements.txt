@@ -1,0 +1,8 @@
+# Runtime
+customtkinter==6.0.0     # modern-looking Tkinter widgets (light/dark mode, rounded corners)
+pillow==13.0.0           # images: app icon and colour emoji icons
+requests==2.34.2         # downloading live currency rates
+
+# Development / build
+pytest==9.2.0            # unit tests
+pyinstaller==6.22.3      # packaging into a single Windows .exe

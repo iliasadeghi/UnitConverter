@@ -1,0 +1,24 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache / bytecode
+__pycache__/
+*.py[cod]
+
+# Test & tool caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# PyInstaller output (build.bat regenerates the .spec file every time)
+build/
+dist/
+*.spec
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
